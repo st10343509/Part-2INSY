@@ -1,0 +1,9 @@
+{
+  "beneficiaryName": "Test User",
+  "beneficiaryAccount": "1234567890",
+  "beneficiaryBankSwift": "ABCDZAJJ",
+  "amount": "1000.00",
+  "currency": "ZAR",
+  "customerReference": "REF-123",
+  "purpose": "Tuition"
+}
